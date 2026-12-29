@@ -168,7 +168,7 @@ For every public update:
 4. Submit the version for review.
 5. Publish it after approval.
 6. Verify the public listing at
-   https://chatgpt.com/plugins/plugins_6a739f43c3b48191b1281a9b2d48b409 and test it from a new
+   https://chatgpt.com/plugins/plugin_asdk_app_6af4c4b2977c8191a01d02daccbd2125 and test it from a new
    ChatGPT chat or Codex task.
 
 Directory users receive the newly published snapshot after step 5. Starting a new chat or task is
