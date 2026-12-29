@@ -24,7 +24,7 @@ workflows therefore protect Email Love's structural conventions, not just canvas
 
 ### 1. Install the public plugin
 
-[Install Email Love from the Plugins Directory](https://chatgpt.com/plugins/plugins_6a739f43c3b48191b1281a9b2d48b409),
+[Install Email Love from the Plugins Directory](https://chatgpt.com/plugins/plugin_asdk_app_6af4c4b2977c8191a01d02daccbd2125),
 then start a new Codex task. The published version is a reviewed snapshot; 4.11 adds campaign
 research and Figma conversion through the consolidated Email Love MCP after review and publication.
 
@@ -266,7 +266,7 @@ is in [CLAUDE-HANDOFF-TEMPLATE-REPAIR-SKILL.md](CLAUDE-HANDOFF-TEMPLATE-REPAIR-S
 
 ## Documentation and support
 
-- [Install the public Email Love plugin](https://chatgpt.com/plugins/plugins_6a739f43c3b48191b1281a9b2d48b409)
+- [Install the public Email Love plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af4c4b2977c8191a01d02daccbd2125)
 - [Agents in Figma](https://help.emaillove.com/plugin/ai/agents-in-figma)
 - [Migrate an existing design system](https://help.emaillove.com/plugin/ai/migrate-design-system)
 - [Email Love support](mailto:hello@emaillove.com)
